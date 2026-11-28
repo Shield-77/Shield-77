@@ -4,6 +4,8 @@
 
 Des applications gratuites, du matériel parfois improbable, beaucoup d'expérimentations et une organisation dont je préfère ne pas parler.
 
+**[Accéder directement aux 14 applications SHIELD](#lécosystème-shield)** · [État technique et priorités de maintenance](PROJECT_STATUS.md)
+
 ## Qui suis-je ?
 
 Je suis un lycéen d'Île-de-France passionné par l'informatique, le hardware, les jeux vidéo et la scène homebrew.
