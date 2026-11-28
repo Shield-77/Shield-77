@@ -12,7 +12,7 @@ Relevé documentaire du 28 novembre 2026. Ce document distingue les releases, le
 | MP3 Downloader | v1.10 | Source disponible ; provenance des dépendances statiques et correspondance avec le CIA à établir. |
 | Radio | v2.0.11 | Source C public annoncé v2.0.11 ; aucun CIA local identique retrouvé pour confirmer les octets du programme. |
 | Online Archive | v0.2.4 | Sources, en-têtes, dépendances et tests synchronisés. Le contenu interne du CIA local et de la release présente les mêmes empreintes ExeFS et RomFS ; l'enveloppe CIA diffère. |
-| Theme Maker | v0.3.5 | Source public interne 1025 ; CIA v0.3.5 interne 1031. Source exact v0.3.5 non identifié. |
+| Theme Maker | v0.3.5 | Source local v0.3.5, licences et laboratoire synchronisés ; CIA local identique à la release (version interne 1031). L'archive source v0.2.11 reste historique. |
 | Theme Music Extractor | v1.0.5 | Source public et CIA local vérifiés ; CIA local identique à la release. |
 | Online Art | v0.1.9 | Source C public annoncé v0.1.9 ; correspondance binaire exacte non vérifiée. La v0.2.0 locale reste hors publication. |
 | MP4 Player | v1.1.11 | Source C++ synchronisé depuis le projet local dont le CIA est identique à la release ; provenance FFmpeg à établir. |
@@ -31,7 +31,7 @@ Pour MP3 Downloader, MP4 Player et Optimised Converter, les six archives FFmpeg 
 
 ## Priorités de maintenance
 
-1. Retrouver le source exact de Theme Maker v0.3.5 et confirmer les correspondances binaires encore incertaines pour Radio, Online Art et Checker. Conserver les écarts de ressources signalés dans les dépôts.
+1. Confirmer les correspondances binaires encore incertaines pour Radio, Online Art et Checker. Conserver les écarts de ressources signalés dans les dépôts.
 2. Établir la provenance de FFmpeg et les droits des ressources intégrées aux CIA, avant toute affirmation de conformité ou de reproductibilité. Voir [les consignes FFmpeg](https://ffmpeg.org/legal.html).
 3. Prioriser Updater : tests de téléchargements interrompus, fichiers invalides, identifiants de titre, vérifications TLS, empreintes et confirmations. Une empreinte publiée par la même source ne constitue pas une signature indépendante.
 4. Recueillir des retours sur Old 3DS et 2DS, avec version exacte, résultat attendu et observé. Les tests de laboratoire ou de compilation ne remplacent pas les tests sur console.
@@ -43,4 +43,4 @@ Cette maintenance des dépôts n'a modifié aucun code fonctionnel local, CIA, Q
 
 Utiliser les Issues du dépôt concerné si elles sont ouvertes. Indiquer l'application, sa version, le modèle de console ou navigateur, les étapes de reproduction, le résultat et les éventuels journaux non sensibles. Ne pas publier de jetons OAuth, identifiants personnels ou données privées.
 
-English summary: source availability does not by itself prove that the latest binaries match the public code. Exact local/release CIA matches were confirmed for several projects. Theme Maker v0.3.5 source and FFmpeg binary provenance remain unresolved. This repository maintenance did not change app behavior or release files.
+English summary: source availability does not by itself prove that the latest binaries match the public code. Exact local/release CIA matches were confirmed for several projects, including Theme Maker v0.3.5. FFmpeg binary provenance remains unresolved. This repository maintenance did not change app behavior or release files.
