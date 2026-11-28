@@ -1,4 +1,4 @@
-# 🛡️ SHIELD
+# SHIELD
 
 *Free software, old hardware, questionable planning.*
 
