@@ -493,6 +493,11 @@ Vous voyez probablement où cette histoire nous mène.
 
 Mon écran portable Verbatim, relativement fin et dont la consommation peut atteindre 18 W, m'a finalement servi pour plusieurs projets.
 
+<img width="4080" height="2296" alt="1000235352" src="https://github.com/user-attachments/assets/eb2cc989-785f-4dfe-9609-d8b33e280876" />
+<img width="2296" height="4080" alt="1000234978" src="https://github.com/user-attachments/assets/df926ff6-5bd2-41d2-ac4c-47c1d886b590" />
+
+
+
 ### Mon matériel
 
 - Une Nintendo Wii U achetée d'occasion chez Easy Cash.
