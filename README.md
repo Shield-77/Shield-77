@@ -467,7 +467,11 @@ Le lecteur audio intégré descend de SHIELD DJ Lite, initialement conçu pour u
 
 Nous sommes passés d'une console de 2011 à un Chromebook équipé de 8 Go de RAM, mais nous avons conservé les mêmes habitudes d'optimisation.
 
-La préversion 0.13.4 rassemble dix applications dans un fichier de moins de 450 Ko. Lors d'un premier essai, Chrome indiquait environ 99 Mo de mémoire utilisée. C'est une observation ponctuelle, pas un benchmark complet.
+La préversion 0.13.4 rassemblait déjà dix applications dans un fichier de moins de 450 Ko. Avec la 0.13.5, on est passé à environ 555 Ko : zones de texte dans Writer, édition visuelle des diaporamas, exports PPTX et ODP, thèmes personnalisables, gestion des profils, sauvegardes chiffrées et paroles synchronisées dans DJ Lite.
+
+Lors d'un essai sur mon Chromebook, Chrome indiquait environ 87 Mo pour l'onglet pendant la lecture audio, contre environ 99 Mo lors d'une observation antérieure sur la 0.13.4. Les conditions n'étaient pas identiques : ce ne sont pas des mesures comparatives contrôlées. Le benchmark intégré a également relevé 60,01 rappels d'animation par seconde avec DJ réduit.
+
+Le but reste le même : exploiter utilement le matériel qui m'a été fourni, pas faire la promotion de l'école ni modifier les protections de ChromeOS.
 
 Je voulais écouter un MP3 sur ma 3DS. Me voilà avec un environnement de bureau pour Chromebook.
 
@@ -475,7 +479,7 @@ Logique.
 
 C'est aussi de cette expérience qu'est née une nouvelle devise pour SHIELD : **prendre le problème à l'envers.**
 
-[Télécharger SHIELD OS](https://github.com/Shield-77/Shield-Web-OS/releases)
+[Découvrir SHIELD OS et ses sources](https://github.com/Shield-77/Shield-Web-OS) · [Releases](https://github.com/Shield-77/Shield-Web-OS/releases)
 
 ### Old Nintendo 3DS
 
@@ -626,7 +630,7 @@ Toutes ces applications sont gratuites. La plupart sont conçues en priorité po
 
 | Application | Description |
 |---|---|
-| [SHIELD OS](https://github.com/Shield-77/Shield-Web-OS) | Environnement de bureau HTML autonome, optimisé pour Chromebook : traitement de texte, diaporamas, studio audio, convertisseur et utilitaires. |
+| [SHIELD OS](https://github.com/Shield-77/Shield-Web-OS) | Environnement de bureau HTML autonome pour Chromebook : Writer, Slides (exports PPTX/ODP), DJ Lite avec Lyrics Studio, convertisseur, thèmes et sauvegardes locales chiffrées. |
 
 ## Et l'intelligence artificielle ?
 
