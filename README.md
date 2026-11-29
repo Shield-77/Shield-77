@@ -4,7 +4,7 @@
 
 Des applications gratuites, du matériel parfois improbable, beaucoup d'expérimentations et une organisation dont je préfère ne pas parler.
 
-**[Accéder directement aux 14 applications SHIELD](#lécosystème-shield)** · [État technique et priorités de maintenance](PROJECT_STATUS.md)
+**[Accéder directement aux 15 projets SHIELD](#lécosystème-shield)** · [État technique et priorités de maintenance](PROJECT_STATUS.md)
 
 ## Qui suis-je ?
 
@@ -24,7 +24,7 @@ Malheureusement, je n'avais plus le budget pour la faire réparer. Et puisqu'ell
 
 Ça aurait pourtant été assez fun.
 
-Aujourd'hui, je développe principalement des applications homebrew pour Old Nintendo 3DS avec l'assistance d'OpenAI Codex et de ChatGPT.
+Aujourd'hui, je développe principalement des applications homebrew pour Old Nintendo 3DS ainsi que des applications Web pour Chromebook, avec l'assistance d'OpenAI Codex et de ChatGPT.
 
 ## Pourquoi avoir acheté une Wii U fin 2025 ?
 
@@ -451,6 +451,32 @@ Je continue donc à développer l'écosystème SHIELD, à expérimenter de nouve
 
 Merci les trous dans l'emploi du temps, j'imagine ?
 
+#### Et puis, SHIELD OS
+
+Au début, je voulais simplement disposer de quelques outils pratiques sur mon Chromebook, notamment pour écrire des documents et créer des diaporamas.
+
+Puisque Chrome était déjà disponible, pourquoi modifier le système alors que le navigateur pouvait lui-même devenir un environnement de travail ?
+
+C'est ainsi qu'est né [**SHIELD OS**](https://github.com/Shield-77/Shield-Web-OS), un environnement de bureau web gratuit et open source, conçu en priorité pour l'ASUS Chromebook CM1406CM4A distribué par la région Île-de-France.
+
+Un seul fichier HTML, sans installation ni droits administrateur, avec un bureau personnalisable, des fenêtres, un traitement de texte, un éditeur de diaporamas et un studio audio. Le projet respecte les restrictions du système hôte.
+
+Et le plus ironique dans cette histoire ?
+
+Le lecteur audio intégré descend de SHIELD DJ Lite, initialement conçu pour une Old 3DS équipée de 128 Mo de RAM. Ses concepts et effets ont été adaptés au navigateur dans SHIELD DJ Lite Web, puis intégrés à SHIELD OS.
+
+Nous sommes passés d'une console de 2011 à un Chromebook équipé de 8 Go de RAM, mais nous avons conservé les mêmes habitudes d'optimisation.
+
+La préversion 0.13.4 rassemble dix applications dans un fichier de moins de 450 Ko. Lors d'un premier essai, Chrome indiquait environ 99 Mo de mémoire utilisée. C'est une observation ponctuelle, pas un benchmark complet.
+
+Je voulais écouter un MP3 sur ma 3DS. Me voilà avec un environnement de bureau pour Chromebook.
+
+Logique.
+
+C'est aussi de cette expérience qu'est née une nouvelle devise pour SHIELD : **prendre le problème à l'envers.**
+
+[Télécharger SHIELD OS](https://github.com/Shield-77/Shield-Web-OS/releases)
+
 ### Old Nintendo 3DS
 
 Ma console principale de test.
@@ -596,13 +622,19 @@ Toutes ces applications sont gratuites. La plupart sont conçues en priorité po
 | [SHIELD Updater](https://github.com/Shield-77/Shield-Updater) | Téléchargez, installez et mettez à jour les applications SHIELD depuis votre console. |
 | [SHIELD Checker](https://github.com/Shield-77/Shield-Checker) | Consultez les informations de votre console et obtenez une aide au diagnostic. |
 
+### Environnements de travail Web
+
+| Application | Description |
+|---|---|
+| [SHIELD OS](https://github.com/Shield-77/Shield-Web-OS) | Environnement de bureau HTML autonome, optimisé pour Chromebook : traitement de texte, diaporamas, studio audio, convertisseur et utilitaires. |
+
 ## Et l'intelligence artificielle ?
 
 Oui, j'utilise l'intelligence artificielle.
 
 Non, je ne vais pas prétendre avoir écrit personnellement chaque ligne de code de mes applications.
 
-OpenAI Codex participe principalement au développement des applications 3DS. ChatGPT a notamment participé au développement de SHIELD DJ Lite Web.
+OpenAI Codex participe principalement au développement des applications 3DS. ChatGPT a notamment participé au développement de SHIELD DJ Lite Web et de SHIELD OS.
 
 Je m'occupe de la conception, des fonctionnalités, des interfaces, des expérimentations et des tests sur du véritable matériel.
 
@@ -665,7 +697,7 @@ J'aime trouver de nouvelles utilisations au matériel que je possède déjà.
 
 Un Thomson trop lent, trop chaud et sans pilote audio ? Un terminal pour Codex.
 
-Un Chromebook trop restreint ? Des applications HTML.
+Un Chromebook trop restreint ? Des applications HTML, puis SHIELD OS.
 
 Un Pavilion dont certaines pièces lâchent ? Un ordinateur semi-fixe.
 
