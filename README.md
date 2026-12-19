@@ -2,9 +2,9 @@
 
 *Free software, old hardware, questionable planning.*
 
-Je suis un lycéen passionné d'informatique, de hardware, de jeux vidéo et de homebrew.
+Je suis un lycéen passionné d'informatique, de hardware, de jeux vidéo et de homebrew (et un peu trop de callie 💀).
 
-Je développe des applications gratuites pour Nintendo 3DS ainsi que des projets Web fonctionnant directement dans le navigateur, avec l'assistance de ChatGPT et d'OpenAI Codex.
+Je développe des applications gratuites pour Nintendo 3DS ainsi que des projets Web fonctionnant directement dans le navigateur, avec Codex.
 
 J'aime particulièrement trouver de nouvelles utilisations au matériel que je possède déjà. Surtout quand ce matériel est censé être trop vieux ou trop peu performant pour faire quelque chose d'intéressant.
 
