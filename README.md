@@ -263,15 +263,13 @@ Ces projets sont indépendants et ne sont pas affiliés à Nintendo.
 
 ## Et l'IA dans tout ça ?
 
-Oui, j'utilise ChatGPT et OpenAI Codex.
-
-Je ne vais pas prétendre avoir écrit personnellement chaque ligne de code de mes applications.
+Oui, j'utilise Codex.
 
 Je travaille sur la conception, les fonctionnalités, les interfaces, les expérimentations et les tests sur du véritable matériel.
 
 Et contrairement à ce qu'on pourrait croire, utiliser une IA ne signifie pas que tout fonctionne du premier coup.
 
-Il faut parfois passer beaucoup de temps à comprendre pourquoi une fonctionnalité ne fonctionne plus après une mise à jour censée justement la réparer. Il faut aussi comprendre beaucoup de types de formats, surtout pour des projets tels que Splat Concerts. Toutes ces idées viennent de mon imagination.
+Il faut parfois passer beaucoup de temps à comprendre pourquoi une fonctionnalité ne fonctionne plus après une mise à jour censée justement la réparer. Il faut aussi comprendre beaucoup de types de formats, surtout pour des projets tels que Splat Concerts. Toutes ces idées viennent de mon imagination (ya vraiment que moi pour ce genre de projets 💀).
 
 Marie qui chante pendant trente secondes sans ouvrir la bouche dans Squid Sisters Concert Remastered en est un excellent exemple.
 
